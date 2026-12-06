@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AKP Academy | Learn & Grow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a class="logo" href="#">AKP <span>ACADEMY</span></a>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#practice">Practice</a>
+    <a href="#progress">Progress</a>
+  </nav>
+  <button id="themeBtn" class="outline-btn">Dark Mode</button>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <p class="eyebrow">YOUR FREE LEARNING PLATFORM</p>
+    <h1>Learn Today.<br><span>Lead Tomorrow.</span></h1>
+    <p class="hero-text">Practice regularly, improve your knowledge and track your learning journey.</p>
+
+    <div class="thought">
+      <p>DAILY INSPIRATION</p>
+      <h3 id="dailyThought">Success comes from consistent effort.</h3>
+    </div>
+
+    <a href="#practice" class="main-btn">Start Learning →</a>
+  </section>
+
+  <section class="stats" id="progress">
+    <div class="stat-card">
+      <p>Attempted</p><h2 id="attempted">0</h2>
+    </div>
+    <div class="stat-card">
+      <p>Correct</p><h2 id="correct">0</h2>
+    </div>
+    <div class="stat-card">
+      <p>Accuracy</p><h2 id="accuracy">0%</h2>
+    </div>
+    <div class="stat-card">
+      <p>Saved</p><h2 id="savedCount">0</h2>
+    </div>
+  </section>
+
+  <section class="practice" id="practice">
+    <div class="section-heading">
+      <p class="eyebrow">PERSONALISE YOUR SESSION</p>
+      <h2>Start Practising</h2>
+      <p>Choose your subject and the number of questions.</p>
+    </div>
+
+    <div class="settings">
+      <div>
+        <label for="subject">Select Subject</label>
+        <select id="subject">
+          <option value="All">All Subjects</option>
+          <option value="Mathematics">Mathematics</option>
+          <option value="Science">Science</option>
+          <option value="Computer Science">Computer Science</option>
+          <option value="General Knowledge">General Knowledge</option>
+          <option value="English">English</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="questionCount">Questions per Session</label>
+        <select id="questionCount">
+          <option value="5">5 Questions</option>
+          <option value="10" selected>10 Questions</option>
+          <option value="20">20 Questions</option>
+          <option value="50">50 Questions</option>
+          <option value="custom">Custom</option>
+        </select>
+      </div>
+
+      <div id="customBox" class="hidden">
+        <label for="customCount">Enter Question Count</label>
+        <input type="number" id="customCount" min="1" max="100" value="15">
+      </div>
+
+      <div>
+        <label for="difficulty">Difficulty</label>
+        <select id="difficulty">
+          <option value="All">All Levels</option>
+          <option value="Easy">Easy</option>
+          <option value="Medium">Medium</option>
+          <option value="Hard">Hard</option>
+        </select>
+      </div>
+    </div>
+
+    <button class="main-btn" id="startBtn">Start Practice →</button>
+  </section>
+
+  <section class="quiz hidden" id="quiz">
+    <div class="quiz-top">
+      <span id="questionNumber">Question 1</span>
+      <span id="subjectName"></span>
+    </div>
+    <div class="progress-track">
+      <div id="progressBar"></div>
+    </div>
+    <h2 id="questionText"></h2>
+    <div id="options"></div>
+    <div id="feedback" class="feedback hidden"></div>
+    <div class="quiz-actions">
+      <button class="outline-btn" id="saveBtn">☆ Save Question</button>
+      <button class="main-btn" id="nextBtn" disabled>Next →</button>
+      <button class="main-btn hidden" id="finishBtn">Finish</button>
+    </div>
+  </section>
+
+  <section class="saved-section">
+    <h2>My Saved Questions</h2>
+    <div id="savedQuestions">
+      <p class="muted">No saved questions yet.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <h3>AKP ACADEMY</h3>
+  <p>Free learning. Better skills. Brighter future.</p>
+  <p>© <span id="year"></span> AKP Academy</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
